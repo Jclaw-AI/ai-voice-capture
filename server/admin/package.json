@@ -17,7 +17,7 @@
     "axios": "^1.7.9",
     "recharts": "^2.13.3",
     "dayjs": "^1.11.13",
-    "i18next": "^23.16.0",
+    "i18next": "^27.2.11",
     "react-i18next": "^15.1.0"
   },
   "devDependencies": {
