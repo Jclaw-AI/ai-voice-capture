@@ -15,7 +15,7 @@
     "antd": "^5.22.0",
     "@ant-design/icons": "^5.5.0",
     "axios": "^1.7.9",
-    "recharts": "^2.13.3",
+    "recharts": "^3.11.3",
     "dayjs": "^1.11.13",
     "i18next": "^23.16.0",
     "react-i18next": "^15.1.0"
