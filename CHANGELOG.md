@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### 修正 / Fixed
+- CI: 管理画面ジョブで pnpm のバージョンを `server/admin/package.json` から読むように修正 / CI: admin job reads the pnpm version from `server/admin/package.json`
+
 ## [0.1.0] - 2026-12-09
 
 ### 追加 / Added
