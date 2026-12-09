@@ -1,0 +1,70 @@
+# docker compose up -d   ->  http://localhost:8090  (API docs: /docs, admin: /admin/)
+name: ai-voice-capture
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-voicecapture}:${POSTGRES_PASSWORD:-voicecapture}@postgres:5432/${POSTGRES_DB:-voicecapture}
+      UPLOAD_DIR: /data/recordings
+    volumes:
+      - recordings_data:/data/recordings
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+  admin:
+    build:
+      context: ./server/admin
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-voicecapture}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-voicecapture}
+      POSTGRES_DB: ${POSTGRES_DB:-voicecapture}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-voicecapture}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  nginx:
+    build:
+      context: ./server/nginx
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-8090}:80"
+    depends_on:
+      - api
+      - admin
+
+  # Optional: a fake OpenAI-compatible ASR + LLM for trying the pipeline without API keys.
+  #   docker compose --profile demo up -d
+  #   then set ASR_BASE_URL / LLM_BASE_URL to http://fake-ai:8000/v1 and any API key.
+  fake-ai:
+    profiles: ["demo"]
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    command: ["uvicorn", "fake_ai:app", "--host", "0.0.0.0", "--port", "8000", "--app-dir", "/app/tests"]
+
+volumes:
+  postgres_data:
+  recordings_data:

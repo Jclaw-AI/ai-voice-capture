@@ -1,0 +1,9 @@
+.git
+.env
+ios
+adapters
+docs
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+server/admin/dist
