@@ -19,7 +19,7 @@ depending on build options) as a separate process for audio decoding; it is not 
 | asyncpg | Apache-2.0 |
 | pydantic, pydantic-core, pydantic-settings | MIT |
 | email-validator | Unlicense |
-| python-jose (+ ecdsa, rsa, pyasn1) | MIT / Apache-2.0 / BSD-2-Clause |
+| PyJWT | MIT |
 | cryptography | Apache-2.0 OR BSD-3-Clause |
 | passlib | BSD |
 | bcrypt | Apache-2.0 |
