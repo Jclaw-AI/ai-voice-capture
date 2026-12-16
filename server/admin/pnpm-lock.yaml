@@ -21,8 +21,8 @@ importers:
         specifier: ^1.11.23
         version: 1.11.23
       i18next:
-        specifier: ^27.2.11
-        version: 27.2.11
+        specifier: ^27.2.12
+        version: 27.2.12
       react:
         specifier: ^18.3.1
         version: 18.3.1
@@ -31,7 +31,7 @@ importers:
         version: 18.3.1(react@18.3.1)
       react-i18next:
         specifier: ^18.0.3
-        version: 18.0.3(i18next@27.2.11)(react@18.3.1)
+        version: 18.0.3(i18next@27.2.12)(react@18.3.1)
       react-router-dom:
         specifier: ^7.18.7
         version: 7.18.7(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -826,8 +826,8 @@ packages:
     resolution: {integrity: sha512-dFcAjpTQFgoLMzC2VwU+C/CbS7uRL0lWmxDITmqm7C+7F0Odmj6s9l6alZc6AELXhrnggM2CeWSXHGOdX2YtwA==}
     engines: {node: '>= 6'}
 
-  i18next@27.2.11:
-    resolution: {integrity: sha512-eVp93JFGHkDvTGnshSzDC+R3Vj1xx4F1Zj8q18CDbt9jeh/chIpKMTQ9Ho8oQTs0gJfJRkQtySk/eUVD2PsooQ==}
+  i18next@27.2.12:
+    resolution: {integrity: sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -2068,7 +2068,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  i18next@27.2.11: {}
+  i18next@27.2.12: {}
 
   internmap@2.0.3: {}
 
@@ -2451,10 +2451,10 @@ snapshots:
       react: 18.3.1
       scheduler: 0.23.2
 
-  react-i18next@18.0.3(i18next@27.2.11)(react@18.3.1):
+  react-i18next@18.0.3(i18next@27.2.12)(react@18.3.1):
     dependencies:
       html-parse-stringify: 4.0.1
-      i18next: 27.2.11
+      i18next: 27.2.12
       react: 18.3.1
 
   react-is@16.13.1: {}
