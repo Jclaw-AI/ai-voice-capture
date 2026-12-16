@@ -5,7 +5,7 @@ asyncpg==0.30.0
 pydantic[email]==2.10.3
 pydantic-settings==2.7.0
 PyJWT==2.15.1
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 bcrypt==3.2.2
 python-multipart==0.0.31
 aiofiles==25.1.0
