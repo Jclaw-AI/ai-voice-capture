@@ -3,7 +3,7 @@ uvicorn[standard]==0.32.1
 sqlalchemy[asyncio]==2.1.10
 asyncpg==0.30.0
 pydantic[email]==2.10.3
-pydantic-settings==2.7.0
+pydantic-settings==2.16.4
 PyJWT==2.15.1
 passlib[bcrypt]==1.7.4
 bcrypt==3.2.2
