@@ -14,4 +14,4 @@ anthropic==0.40.0
 python-dotenv==1.2.2
 # Speaker embeddings (CPU inference, no torch)
 sherpa-onnx==2.0.3
-numpy>=1.26,<2.0
+numpy>=2.5.5,<3.0
