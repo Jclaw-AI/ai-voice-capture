@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/Jclaw-AI/ai-voice-capture/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Jclaw-AI/ai-voice-capture/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=0A0D14&color=00D2FF"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-Apache_2.0-2E5BFF?style=for-the-badge&labelColor=0A0D14"></a>
-  <a href="https://apirouter.jp/register?aff=jclawai-ai-voice-capture&utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture"><img alt="Powered by APIRouter" src="https://img.shields.io/badge/Powered_by-APIRouter-2E5BFF?style=for-the-badge&labelColor=0A0D14"></a>
+  <a href="https://apirouter.jp/register?utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture"><img alt="Powered by APIRouter" src="https://img.shields.io/badge/Powered_by-APIRouter-2E5BFF?style=for-the-badge&labelColor=0A0D14"></a>
   <a href="https://jclawai.net"><img alt="JClawAI" src="https://img.shields.io/badge/JClawAI-open_source-00D2FF?style=for-the-badge&labelColor=0A0D14"></a>
 </p>
 
@@ -23,7 +23,7 @@ Record and forget. **Transcription → AI turns it into a summary, key points, t
 - **Speaker recognition (experimental)**: people you have named once are labeled by voiceprint (a small CPU-only model). Needs an ASR that returns speaker turns (see Under the hood)
 - **Three recording sources**: iPhone microphone, audio file import, and uploads from external devices ([adapters](adapters/))
 - **Host it yourself**: one `docker compose up` for the server. Data stays on your server. The iOS app also has an on-device local mode
-- **Bring your own AI**: the LLM is any OpenAI-compatible API ([APIRouter](https://apirouter.jp/register?aff=jclawai-ai-voice-capture&utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture) by default); transcription is configured separately. Both can be changed in the admin panel
+- **Bring your own AI**: the LLM is any OpenAI-compatible API ([APIRouter](https://apirouter.jp/register?utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture) by default); transcription is configured separately. Both can be changed in the admin panel
 
 ## Layout
 
@@ -140,4 +140,4 @@ For questions and discussion, join the [JClawAI community](https://jclawai.net).
   </picture>
 </a>
 
-Open source and community for AI builders in Japan. Powered by [APIRouter](https://apirouter.jp/register?aff=jclawai-ai-voice-capture&utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture).
+Open source and community for AI builders in Japan. Powered by [APIRouter](https://apirouter.jp/register?utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture).
