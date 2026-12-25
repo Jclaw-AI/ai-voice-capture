@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/Jclaw-AI/ai-voice-capture/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/Jclaw-AI/ai-voice-capture/ci.yml?branch=main&style=for-the-badge&label=CI&labelColor=0A0D14&color=00D2FF"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/License-Apache_2.0-2E5BFF?style=for-the-badge&labelColor=0A0D14"></a>
-  <a href="https://apirouter.jp/register?aff=jclawai-ai-voice-capture&utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture"><img alt="Powered by APIRouter" src="https://img.shields.io/badge/Powered_by-APIRouter-2E5BFF?style=for-the-badge&labelColor=0A0D14"></a>
+  <a href="https://apirouter.jp/register?utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture"><img alt="Powered by APIRouter" src="https://img.shields.io/badge/Powered_by-APIRouter-2E5BFF?style=for-the-badge&labelColor=0A0D14"></a>
   <a href="https://jclawai.net"><img alt="JClawAI" src="https://img.shields.io/badge/JClawAI-open_source-00D2FF?style=for-the-badge&labelColor=0A0D14"></a>
 </p>
 
@@ -23,7 +23,7 @@
 - **話者の識別（実験的）**：一度名前を付けた人を声紋で自動ラベル付け（CPU だけで動く小さなモデル）。話者分離の結果を返す ASR が必要です（下記「技術的なポイント」）
 - **録音ソースは 3 つ**：iPhone のマイク、音声ファイルの読み込み、外部デバイスからのアップロード（[アダプター](adapters/)）
 - **セルフホスト**：サーバーは `docker compose up` ひとつ。データは自分のサーバーにだけ保存。iOS アプリには端末だけで使えるローカルモードもあります
-- **AI の接続先は自由**：LLM は OpenAI 互換 API（既定は [APIRouter](https://apirouter.jp/register?aff=jclawai-ai-voice-capture&utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture)）、文字起こしは別に設定。管理画面からも変更できます
+- **AI の接続先は自由**：LLM は OpenAI 互換 API（既定は [APIRouter](https://apirouter.jp/register?utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture)）、文字起こしは別に設定。管理画面からも変更できます
 
 ## 構成
 
@@ -140,4 +140,4 @@ Issue や Pull Request を歓迎します。[CONTRIBUTING.md](CONTRIBUTING.md) �
   </picture>
 </a>
 
-日本の AI ビルダーのための、オープンソースとコミュニティ。 Powered by [APIRouter](https://apirouter.jp/register?aff=jclawai-ai-voice-capture&utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture).
+日本の AI ビルダーのための、オープンソースとコミュニティ。 Powered by [APIRouter](https://apirouter.jp/register?utm_source=github&utm_medium=readme&utm_campaign=ai-voice-capture).
